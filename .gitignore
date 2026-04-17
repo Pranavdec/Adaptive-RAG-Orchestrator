@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.ipynb_checkpoints/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+
+# Project Data (Local)
+data/raw/
+data/chroma_db/
+data/qa_pairs/
+data/results/
+data/metrics/
+data/metrics*/
+data/results*/
+data/users*/
+old_logs/
+logs_*/
+config/config_backup.yaml
+
+# Local backup file
+src/core/ado copy.py
+
+# Logs
+*.log
+.deepeval
+
+Untitled-1.ipynb
+Untitled-2.ipynb
+test_*.py
